@@ -1,0 +1,45 @@
+# ---------------------------------
+# GÉNÉRAL (Système & VS Code)
+# ---------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# IMPORTANT : Ne jamais envoyer les clés de sécurité
+.env
+.env.backup
+.env.production
+
+# ---------------------------------
+# TOUTES LES DÉPENDANCES (Lourds !)
+# ---------------------------------
+# Le "**" signifie : cherche dans n'importe quel dossier
+**/node_modules/
+**/vendor/
+
+# ---------------------------------
+# SPÉCIFIQUE BACKEND (Laravel)
+# ---------------------------------
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+backend/storage/framework/cache/data/
+backend/storage/framework/sessions/
+backend/storage/framework/testing/
+backend/storage/framework/views/
+backend/storage/logs/
+backend/phpunit.xml
+backend/public/build/
+
+# ---------------------------------
+# SPÉCIFIQUE MOBILE (Expo)
+# ---------------------------------
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/*.jks
+mobile/*.keystore
+mobile/android/app/build/
+mobile/ios/build/
+mobile/ios/Pods/
